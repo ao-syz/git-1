@@ -1,0 +1,16 @@
+# 忽略OS生成的文件
+.DS_Store
+Thumbs.db
+
+# 忽略IDE配置文件
+.idea/
+.vscode/
+*.iml
+
+# 忽略日志文件
+*.log
+npm-debug.log*
+
+# 忽略临时文件
+*.tmp
+*.swp
