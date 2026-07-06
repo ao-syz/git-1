@@ -14,3 +14,6 @@ npm-debug.log*
 # 忽略临时文件
 *.tmp
 *.swp
+
+# 忽略 WorkBuddy 工作文件
+.workbuddy/
